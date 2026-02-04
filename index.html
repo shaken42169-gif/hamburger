@@ -1,258 +1,242 @@
 <!DOCTYPE html>
-<html lang="zh-TW" class="scroll-smooth">
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>個人陪玩服務 | 專業．單純．好隊友</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#0f172a', // 深藍 (Slate-900) - 穩重
-                        secondary: '#334155', // 灰藍 (Slate-700)
-                        accent: '#0ea5e9', // 亮藍 (Sky-500) - 點綴
-                        surface: '#f8fafc', // 淺灰白 (Slate-50)
-                    },
-                    fontFamily: {
-                        sans: ['Noto Sans TC', 'sans-serif'],
-                    }
-                }
-            }
+  <!-- ===== Global & SEO ===== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>漢堡陪玩｜個人遊戲陪玩服務</title>
+
+  <meta name="description" content="漢堡陪玩｜個人經營遊戲陪玩服務，不透過仲介，真實、安全、專業。支援 LOL / Valorant / Apex，僅 Discord 聯絡。" />
+
+  <!-- Open Graph（Discord / FB 預覽） -->
+  <meta property="og:title" content="漢堡陪玩｜個人遊戲陪玩服務" />
+  <meta property="og:description" content="一人經營｜非平台｜非詐騙｜僅 Discord 聯絡" />
+  <meta property="og:type" content="website" />
+  <!-- TODO: 換成你自己的預覽圖 -->
+  <meta property="og:image" content="https://via.placeholder.com/1200x630" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Noto Sans TC', 'system-ui']
+          }
         }
-    </script>
+      }
+    }
+  </script>
 </head>
-<body class="bg-surface text-slate-800 font-sans leading-relaxed">
 
-    <nav class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <div class="flex-shrink-0 flex items-center">
-                    <span class="font-bold text-xl text-primary tracking-wider">GAME MATE</span>
-                </div>
-                <div class="hidden md:flex space-x-8">
-                    <a href="#about" class="text-slate-600 hover:text-accent transition">關於我</a>
-                    <a href="#services" class="text-slate-600 hover:text-accent transition">服務價格</a>
-                    <a href="#rules" class="text-slate-600 hover:text-accent transition">規則界線</a>
-                    <a href="#process" class="text-slate-600 hover:text-accent transition">下單流程</a>
-                </div>
-                <div>
-                    <a href="#contact" class="px-4 py-2 rounded-md bg-primary text-white hover:bg-slate-800 transition text-sm font-medium">
-                        聯絡我
-                    </a>
-                </div>
-            </div>
-        </div>
-    </nav>
+<body class="font-sans bg-slate-50 text-slate-700 scroll-smooth">
 
-    <header id="home" class="pt-32 pb-20 px-4 text-center bg-white">
-        <div class="max-w-4xl mx-auto">
-            <span class="inline-block py-1 px-3 rounded-full bg-slate-100 text-slate-600 text-sm font-medium mb-6">
-                個人經營 • 非仲介 • 純陪玩
-            </span>
-            <h1 class="text-4xl md:text-5xl font-bold text-primary mb-6">
-                不想一個人排位？<br>
-                <span class="text-accent">找個穩定的隊友吧。</span>
-            </h1>
-            <p class="text-lg text-slate-600 mb-10 max-w-2xl mx-auto">
-                我是 [您的暱稱]，專注提供高品質的遊戲陪伴服務。<br>
-                不論是輕鬆聊天還是專注爬分，這裡只有單純的遊戲樂趣。
-            </p>
-            <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="#process" class="px-8 py-3 rounded-lg bg-accent text-white font-bold hover:bg-sky-600 transition shadow-lg shadow-sky-200">
-                    查看如何預約
-                </a>
-                <a href="#services" class="px-8 py-3 rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-50 transition">
-                    了解價格
-                </a>
-            </div>
-        </div>
-    </header>
+<!-- ===== Navbar ===== -->
+<header class="fixed top-0 w-full bg-white/80 backdrop-blur border-b z-50">
+  <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <div class="font-bold text-lg text-slate-800">漢堡陪玩</div>
 
-    <section class="py-8 bg-slate-100 border-y border-slate-200">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-            <p class="text-sm text-slate-500 font-medium">
-                ⚠️ <span class="font-bold text-slate-700">服務聲明：</span>
-                本服務為個人接案，嚴禁涉及色情、博弈、詐騙或任何違法行為。
-                <br class="hidden sm:inline">雙方互動僅限於語音與遊戲內容，請保持基本禮貌。
-            </p>
-        </div>
-    </section>
+    <ul class="hidden md:flex gap-6 text-sm">
+      <li><a href="#about" class="hover:text-slate-900">關於我</a></li>
+      <li><a href="#services" class="hover:text-slate-900">服務價格</a></li>
+      <li><a href="#rules" class="hover:text-slate-900">服務規則</a></li>
+      <li><a href="#order" class="hover:text-slate-900">下單流程</a></li>
+      <li><a href="#contact" class="hover:text-slate-900">聯絡方式</a></li>
+    </ul>
 
-    <section id="about" class="py-20 px-4">
-        <div class="max-w-4xl mx-auto">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-primary">關於我</h2>
-                <div class="w-16 h-1 bg-accent mx-auto mt-4"></div>
-            </div>
-            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 flex flex-col md:flex-row gap-8 items-center">
-                <div class="w-32 h-32 bg-slate-200 rounded-full flex-shrink-0 flex items-center justify-center text-4xl">
-                    🎮
-                </div>
-                <div class="flex-1">
-                    <h3 class="text-xl font-bold text-primary mb-2">Hello, 我是 [您的暱稱]</h3>
-                    <p class="text-slate-600 mb-4">
-                        擁有 5 年遊戲經驗，擅長溝通與配合。比起勝負，我更在意遊戲過程的體驗。
-                        我可以是你的專屬輔助，也可以是陪你聊天的路人隊友。
-                    </p>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-sm">#情緒穩定</span>
-                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-sm">#不氣氛</span>
-                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-sm">#好溝通</span>
-                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded text-sm">#語音清晰</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- Mobile Button -->
+    <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+  </nav>
 
-    <section id="services" class="py-20 px-4 bg-white">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-primary">服務方案</h2>
-                <p class="text-slate-500 mt-4">公開透明，沒有隱藏費用</p>
-            </div>
-            
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="p-6 rounded-xl border border-slate-200 hover:border-accent hover:shadow-lg transition duration-300">
-                    <h3 class="text-xl font-bold text-slate-800 mb-2">單小時體驗</h3>
-                    <div class="text-3xl font-bold text-accent mb-4">NT$ 150 <span class="text-base text-slate-400 font-normal">/ 小時</span></div>
-                    <ul class="text-slate-600 space-y-3 mb-8 text-sm">
-                        <li class="flex items-center">✓ 指定一款遊戲</li>
-                        <li class="flex items-center">✓ 全程語音通話</li>
-                        <li class="flex items-center">✓ 適合初次體驗</li>
-                    </ul>
-                </div>
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+    <a href="#about" class="block px-4 py-3">關於我</a>
+    <a href="#services" class="block px-4 py-3">服務價格</a>
+    <a href="#rules" class="block px-4 py-3">服務規則</a>
+    <a href="#order" class="block px-4 py-3">下單流程</a>
+    <a href="#contact" class="block px-4 py-3">聯絡方式</a>
+  </div>
+</header>
 
-                <div class="p-6 rounded-xl border-2 border-accent shadow-lg relative bg-sky-50/30">
-                    <div class="absolute top-0 right-0 bg-accent text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">熱門選擇</div>
-                    <h3 class="text-xl font-bold text-slate-800 mb-2">暢玩套餐 (3hr)</h3>
-                    <div class="text-3xl font-bold text-accent mb-4">NT$ 400 <span class="text-base text-slate-400 font-normal">/ 次</span></div>
-                    <ul class="text-slate-600 space-y-3 mb-8 text-sm">
-                        <li class="flex items-center">✓ 比單點更優惠</li>
-                        <li class="flex items-center">✓ 優先安排時段</li>
-                        <li class="flex items-center">✓ 包含賽後覆盤聊天</li>
-                    </ul>
-                </div>
+<!-- Spacer -->
+<div class="h-20"></div>
 
-                <div class="p-6 rounded-xl border border-slate-200 hover:border-accent hover:shadow-lg transition duration-300">
-                    <h3 class="text-xl font-bold text-slate-800 mb-2">包週/長期</h3>
-                    <div class="text-3xl font-bold text-accent mb-4">私訊 <span class="text-base text-slate-400 font-normal">洽談</span></div>
-                    <ul class="text-slate-600 space-y-3 mb-8 text-sm">
-                        <li class="flex items-center">✓ 固定時段保留</li>
-                        <li class="flex items-center">✓ 專屬客製化需求</li>
-                        <li class="flex items-center">✓ Discord 專屬身份組</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- ===== Hero ===== -->
+<section class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+  <div>
+    <h1 class="text-4xl font-bold text-slate-800 mb-6">
+      個人經營的遊戲陪玩服務
+    </h1>
+    <p class="mb-8 leading-relaxed">
+      我是 <strong>漢堡陪玩</strong>，一人經營、無仲介、不轉單。  
+      專注於乾淨、舒適、專業的遊戲陪玩體驗。
+    </p>
 
-    <section id="rules" class="py-20 px-4 bg-slate-50">
-        <div class="max-w-4xl mx-auto">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-primary">陪玩守則</h2>
-                <p class="text-slate-500 mt-4">為了雙方良好的體驗，請詳閱以下規則</p>
-            </div>
-            
-            <div class="grid md:grid-cols-2 gap-6">
-                <div class="bg-white p-6 rounded-lg shadow-sm">
-                    <h4 class="font-bold text-red-500 mb-3 flex items-center">
-                        <span class="mr-2">🚫</span> 禁止事項
-                    </h4>
-                    <ul class="space-y-2 text-slate-600 text-sm">
-                        <li>• 不開視訊鏡頭，僅語音或文字。</li>
-                        <li>• 不涉及任何私下感情發展。</li>
-                        <li>• 不接受任何線下（現實）見面邀約。</li>
-                        <li>• 禁止言語騷擾、辱罵或不雅話題。</li>
-                    </ul>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-sm">
-                    <h4 class="font-bold text-green-600 mb-3 flex items-center">
-                        <span class="mr-2">✅</span> 服務須知
-                    </h4>
-                    <ul class="space-y-2 text-slate-600 text-sm">
-                        <li>• 採「先付款，後服務」制。</li>
-                        <li>• 若需取消預約，請至少提前 2 小時告知。</li>
-                        <li>• 遊戲中若遇不可抗力斷線，會補時數。</li>
-                        <li>• 語音軟體主要使用 Discord。</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div class="flex gap-4">
+      <a href="#services" class="px-6 py-3 rounded-lg bg-slate-800 text-white hover:bg-slate-700">
+        查看服務價格
+      </a>
+      <a href="#order" class="px-6 py-3 rounded-lg border border-slate-300 hover:bg-slate-100">
+        立即預約
+      </a>
+    </div>
+  </div>
 
-    <section id="process" class="py-20 px-4">
-        <div class="max-w-4xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold text-primary">預約流程</h2>
-            </div>
-            
-            <div class="relative">
-                <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-slate-200 -z-10 transform -translate-y-1/2"></div>
-                
-                <div class="grid md:grid-cols-4 gap-8">
-                    <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center">
-                        <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">1</div>
-                        <h4 class="font-bold mb-2">填寫表單</h4>
-                        <p class="text-sm text-slate-500">選擇方案、時間與遊戲類型</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center">
-                        <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">2</div>
-                        <h4 class="font-bold mb-2">確認排程</h4>
-                        <p class="text-sm text-slate-500">我會透過 Discord 或 Email 確認</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center">
-                        <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">3</div>
-                        <h4 class="font-bold mb-2">完成付款</h4>
-                        <p class="text-sm text-slate-500">轉帳/街口支付，截圖回傳</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center">
-                        <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">4</div>
-                        <h4 class="font-bold mb-2">開始遊戲</h4>
-                        <p class="text-sm text-slate-500">加入語音頻道，準時開玩</p>
-                    </div>
-                </div>
-            </div>
+  <div class="flex justify-center">
+    <!-- TODO: 換成你的頭貼 -->
+    <img src="https://via.placeholder.com/260"
+         alt="Avatar"
+         class="rounded-full shadow-lg">
+  </div>
+</section>
 
-            <div class="mt-16 text-center">
-                <p class="mb-6 text-slate-600">準備好開始了嗎？</p>
-                <a href="https://docs.google.com/forms/u/0/" target="_blank" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all duration-200 bg-accent rounded-lg hover:bg-sky-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent shadow-lg shadow-sky-200/50">
-                    📝 立即填寫預約表單
-                </a>
-                <p class="mt-4 text-xs text-slate-400">點擊將開啟 Google 表單</p>
-            </div>
-        </div>
-    </section>
+<!-- ===== About ===== -->
+<section id="about" class="bg-white py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-2xl font-bold text-slate-800 mb-6">關於我</h2>
+    <p class="leading-relaxed mb-6">
+      遊戲經驗多年，擅長 LOL、Valorant、Apex。  
+      語音風格偏向 <strong>冷靜報點 / 輕鬆聊天 / 不吵不黏</strong>。
+    </p>
 
-    <section id="contact" class="py-20 px-4 bg-primary text-white">
-        <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-3xl font-bold mb-8">聯絡方式</h2>
-            <p class="text-slate-300 mb-10">
-                有任何問題，歡迎透過以下方式聯繫我。<br>
-                通常會在 12 小時內回覆。
-            </p>
-            
-            <div class="flex flex-col sm:flex-row justify-center gap-6">
-                <a href="https://discord.com/" target="_blank" class="flex items-center justify-center px-6 py-3 bg-[#5865F2] hover:bg-[#4752c4] rounded-lg transition text-white font-medium">
-                    <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037 3.42 3.42 0 0 0-.64 1.314 18.274 18.274 0 0 0-5.426 0 3.42 3.42 0 0 0-.641-1.314.076.076 0 0 0-.078-.037 19.736 19.736 0 0 0-4.885 1.515.077.077 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.418 2.157-2.418 1.21 0 2.176 1.095 2.157 2.418 0 1.334-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.095 2.157 2.418 0 1.334-.946 2.419-2.157 2.419z"/></svg>
-                    Discord 私訊
-                </a>
-                
-                <a href="https://instagram.com/" target="_blank" class="flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 rounded-lg transition text-white font-medium">
-                    <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                    Instagram
-                </a>
-            </div>
-        </div>
-    </section>
+    <div class="bg-slate-100 border-l-4 border-slate-400 p-4 rounded">
+      <strong>非詐騙聲明：</strong>  
+      本網站與服務皆為本人經營，不屬於任何平台或仲介。
+    </div>
+  </div>
+</section>
 
-    <footer class="bg-primary text-slate-500 py-6 text-center text-sm border-t border-slate-800">
-        <p>&copy; 2025 Game Mate. All rights reserved.</p>
-        <p class="mt-2 text-xs opacity-50">本網站不蒐集任何個人資料，所有交易均由使用者自行協調。</p>
-    </footer>
+<!-- ===== Services ===== -->
+<section id="services" class="py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-2xl font-bold text-slate-800 mb-10">服務與價格</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Card -->
+      <div class="bg-white p-6 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition">
+        <h3 class="font-bold text-lg mb-2">單小時體驗</h3>
+        <p class="text-2xl font-bold mb-4">$XXX</p>
+        <ul class="text-sm space-y-2">
+          <li>✔ Discord 語音</li>
+          <li>✔ 任一支援遊戲</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition">
+        <h3 class="font-bold text-lg mb-2">包夜方案</h3>
+        <p class="text-2xl font-bold mb-4">$XXX</p>
+        <ul class="text-sm space-y-2">
+          <li>✔ 長時間陪玩</li>
+          <li>✔ 放鬆聊天</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition">
+        <h3 class="font-bold text-lg mb-2">包月方案</h3>
+        <p class="text-2xl font-bold mb-4">$XXX</p>
+        <ul class="text-sm space-y-2">
+          <li>✔ 優先排單</li>
+          <li>✔ 固定時段</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Rules ===== -->
+<section id="rules" class="bg-white py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-2xl font-bold text-slate-800 mb-8">服務規則與界線</h2>
+
+    <ul class="space-y-4">
+      <li class="flex gap-2 text-red-600">❌ 不開視訊鏡頭</li>
+      <li class="flex gap-2 text-red-600">❌ 不涉及色情、不談私人感情</li>
+      <li class="flex gap-2 text-red-600">❌ 不提供私人通訊軟體（僅 Discord）</li>
+      <li class="flex gap-2 text-green-600">✅ 需先付款後服務</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== Order ===== -->
+<section id="order" class="py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-2xl font-bold text-slate-800 mb-10">下單流程</h2>
+
+    <ol class="space-y-4 list-decimal list-inside">
+      <li>填寫預約表單</li>
+      <li>等待 Discord 確認</li>
+      <li>完成付款</li>
+      <li>開始遊戲</li>
+    </ol>
+
+    <!-- TODO: 換成 Google Form -->
+    <a href="#" class="inline-block mt-8 px-6 py-3 bg-slate-800 text-white rounded-lg">
+      前往下單
+    </a>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="bg-white py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-2xl font-bold text-slate-800 mb-8">聯絡方式</h2>
+
+    <div class="flex items-center gap-4 mb-6">
+      <span id="discordId" class="font-mono">YourDiscord#0000</span>
+      <button id="copyBtn" class="px-3 py-1 border rounded">複製</button>
+    </div>
+
+    <!-- TODO: 換成你的 IG -->
+    <a href="https://instagram.com/" target="_blank" class="underline">
+      Instagram
+    </a>
+  </div>
+</section>
+
+<!-- Toast -->
+<div id="toast" class="fixed bottom-6 right-6 hidden bg-slate-800 text-white px-4 py-2 rounded">
+  Copied!
+</div>
+
+<!-- ===== Footer ===== -->
+<footer class="text-center text-sm py-8 text-slate-500">
+  © 2025 漢堡陪玩. All rights reserved. <br>
+  本服務僅為遊戲陪玩，不涉及任何違法活動。
+</footer>
+
+<!-- ===== JS ===== -->
+<script>
+  // Mobile Menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  menuBtn.onclick = () => {
+    mobileMenu.classList.toggle('hidden');
+  };
+
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.onclick = () => mobileMenu.classList.add('hidden');
+  });
+
+  // Copy Discord
+  const copyBtn = document.getElementById('copyBtn');
+  const discordId = document.getElementById('discordId').innerText;
+  const toast = document.getElementById('toast');
+
+  copyBtn.onclick = () => {
+    navigator.clipboard.writeText(discordId);
+    toast.classList.remove('hidden');
+    setTimeout(() => toast.classList.add('hidden'), 3000);
+  };
+</script>
 
 </body>
 </html>
